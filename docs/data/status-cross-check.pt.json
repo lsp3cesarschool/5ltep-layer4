@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
  "label": "verificação cruzada",
- "message": "sincronizada · 2026-11-30",
- "color": "brightgreen"
+ "message": "desatualizada: 2 divergência(s) · 2026-12-01",
+ "color": "orange"
 }
