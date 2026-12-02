@@ -7,9 +7,9 @@ first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-06-09
 - **Datasets in the latest snapshot:** 79
-- **Changes recorded as PROV events:** 53 (5 critical)
+- **Changes recorded as PROV events:** 55 (5 critical)
 - **New datasets:** 23
-- **Last change detected:** 2026-11-25 21:37 UTC
+- **Last change detected:** 2026-12-02 02:09 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -20,6 +20,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Month | PROV events | Critical | New datasets |
 |---|---:|---:|---:|
+| 2026-12 | 2 | 0 | 0 |
 | 2026-11 | 13 | 5 | 10 |
 | 2026-10 | 8 | 0 | 5 |
 | 2026-09 | 8 | 0 | 0 |
@@ -31,6 +32,8 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-02 02:09 | [Fiscalização - termo de apreensão](https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-apreensao) | `CONTENT_MOD` | 3 resource URL(s) changed | [log](provenance_logs/89568872-a865-4e19-8a7c-6f11965a3195.jsonld) |
+| 2026-12-02 02:09 | [Efluentes Líquidos](https://dadosabertos.ibama.gov.br/dataset/efluentes-liquidos) | `CONTENT_MOD` | 4 resource URL(s) changed (4 moved from dadosabertos.ibama.gov.br to stibamadadosabertosprd.blob.core.windows.net); license title changed | [log](provenance_logs/5d850331-ceba-46d0-a83e-05f011d9a3e8.jsonld) |
 | 2026-11-25 21:37 | [Pessoas jurídicas inscritas no CTF/AIDA](https://dadosabertos.ibama.gov.br/dataset/pessoas-juridicas-inscritas-no-ctf-aida) | `SCHEMA_DRIFT` | 1 resource(s) added; description edited | [log](provenance_logs/520bbf04-e66f-430b-813b-2efd4bc0d56e.jsonld) |
 | 2026-11-25 21:37 | [Multas ambientais distribuídas por bens tutelados](https://dadosabertos.ibama.gov.br/dataset/multas-ambientais-distribuidas-por-bens-tutelados) | `SCHEMA_DRIFT` | 1 resource(s) added; 1 resource(s) removed; title changed; description edited; resource renamed; resource descriptions edited | [log](provenance_logs/004c4ee8-5580-430e-8cec-b52ac7ea9461.jsonld) |
 | 2026-11-25 21:37 | [Fiscalização – termo de destruição ou inutilização (série A e B)](https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-destruicao-ou-inutilizacao-serie-a-e-b) | `CONTENT_MOD` | 4 resource URL(s) changed (4 moved from dadosabertos.ibama.gov.br to stibamadadosabertosprd.blob.core.windows.net) | [log](provenance_logs/2b346de7-e221-43f7-a155-3993c4353506.jsonld) |
