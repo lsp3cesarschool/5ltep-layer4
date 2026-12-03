@@ -1,11 +1,11 @@
 {
- "status": "STALE",
- "checked_at": "2026-12-01T21:49:05.296817+00:00",
- "duration_seconds": 31.15,
+ "status": "IN_SYNC",
+ "checked_at": "2026-12-03T02:55:26.253119+00:00",
+ "duration_seconds": 62.29,
  "portal_url": "https://dadosabertos.ibama.gov.br",
- "snapshot_run_id": "20261201T015313Z",
- "snapshot_file": "snapshot_20261125T213713Z.json",
- "snapshot_age_hours": 19.93,
+ "snapshot_run_id": "20261202T020921Z",
+ "snapshot_file": "snapshot_20261202T020921Z.json",
+ "snapshot_age_hours": 24.77,
  "monitor_tolerance_hours": 7,
  "coverage_ratio": 1.0,
  "min_coverage_ratio": 0.9,
@@ -16,25 +16,8 @@
   "added": [],
   "removed": []
  },
- "modified": [
-  {
-   "id": "5d850331-ceba-46d0-a83e-05f011d9a3e8",
-   "name": "efluentes-liquidos",
-   "snapshot_metadata_modified": "2021-09-18T12:52:11.218795",
-   "live_metadata_modified": "2026-12-01T20:03:32.091111",
-   "snapshot_num_resources": 4,
-   "live_num_resources": 4
-  },
-  {
-   "id": "89568872-a865-4e19-8a7c-6f11965a3195",
-   "name": "fiscalizacao-termo-de-apreensao",
-   "snapshot_metadata_modified": "2026-11-25T18:55:34.834350",
-   "live_metadata_modified": "2026-12-01T18:47:56.151465",
-   "snapshot_num_resources": 18,
-   "live_num_resources": 18
-  }
- ],
+ "modified": [],
  "errors": [],
- "sentence": "⚠️ **Cross-check stale** — last verified 2026-12-01 21:49 UTC. 2 unreconciled divergence(s); latest snapshot is 19.9h old (> 7h). Monitor workflow may need attention.",
- "sentence_pt": "⚠️ **Verificação cruzada desatualizada** — última verificação em 2026-12-01 21:49 UTC. 2 divergência(s) não reconciliada(s); o snapshot mais recente tem 19,9 h (> 7 h). O workflow de monitoramento pode precisar de atenção."
+ "sentence": "✅ **Cross-check passing** — last verified 2026-12-03 02:55 UTC. All 79 reachable datasets in sync with the live portal (dadosabertos.ibama.gov.br); latest snapshot is 24.8h old.",
+ "sentence_pt": "✅ **Verificação cruzada aprovada** — última verificação em 2026-12-03 02:55 UTC. Todos os 79 conjuntos de dados acessíveis estão sincronizados com o portal ao vivo (dadosabertos.ibama.gov.br); o snapshot mais recente tem 24,8 h."
 }
