@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T07:03:19.952580+00:00",
+ "generated_at": "2026-12-04T07:51:24.099001+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-06-09T14:25:14+00:00",
-  "last_cycle": "2026-12-03T07:02:58+00:00",
-  "cycles": 602,
+  "last_cycle": "2026-12-04T07:51:06+00:00",
+  "cycles": 603,
   "cycles_by_day": {
    "2026-06-09": 2,
    "2026-06-10": 4,
@@ -190,11 +190,12 @@
    "2026-11-30": 1,
    "2026-12-01": 1,
    "2026-12-02": 1,
-   "2026-12-03": 1
+   "2026-12-03": 1,
+   "2026-12-04": 1
   },
-  "cycles_30d": 63,
+  "cycles_30d": 61,
   "max_gap_hours_30d": 28.9,
-  "distinct_snapshots": 44,
+  "distinct_snapshots": 45,
   "failures": [
    {
     "run_id": 45705983742,
@@ -342,21 +343,49 @@
   "unread_last_cycle": []
  },
  "totals": {
-  "datasets": 79,
-  "resources": 491,
+  "datasets": 80,
+  "resources": 492,
   "organizations": 1,
-  "prov_events": 55,
-  "prov_records": 55,
+  "prov_events": 56,
+  "prov_records": 56,
   "critical": 5,
   "datasets_changed": 35,
   "by_type": {
-   "CONTENT_MOD": 50,
+   "CONTENT_MOD": 51,
+   "NEW": 24,
    "SCHEMA_DRIFT": 5,
-   "NEW": 23,
    "REMOVED": 15
   }
  },
  "events": [
+  {
+   "when": "2026-12-04T07:51:06+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "5d850331-ceba-46d0-a83e-05f011d9a3e8",
+   "name": "efluentes-liquidos",
+   "title": "Efluentes Líquidos",
+   "summary": "Metadata timestamp updated",
+   "summary_pt": "Data dos metadados atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "5d850331-ceba-46d0-a83e-05f011d9a3e8.jsonld"
+  },
+  {
+   "when": "2026-12-04T07:51:06+00:00",
+   "type": "NEW",
+   "severity": "INFO",
+   "dataset_id": "0aad26a3-e47d-44c9-a3cd-8ca084bfa977",
+   "name": "audit-probe-1314123",
+   "title": "AUDIT PROBE 1314123 - 可删除",
+   "summary": "Dataset published (1 resources)",
+   "summary_pt": "Conjunto publicado (1 recursos)",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
   {
    "when": "2026-12-02T02:09:21+00:00",
    "type": "CONTENT_MOD",
@@ -1884,6 +1913,19 @@
  ],
  "datasets": [
   {
+   "id": "5d850331-ceba-46d0-a83e-05f011d9a3e8",
+   "name": "efluentes-liquidos",
+   "title": "Efluentes Líquidos",
+   "organization": "Dados Abertos",
+   "resources": 4,
+   "metadata_modified": "2026-12-03T22:01:12.735306",
+   "prov_records": 2,
+   "prov_log": "5d850331-ceba-46d0-a83e-05f011d9a3e8.jsonld",
+   "changes": 2,
+   "last_change": "2026-12-04T07:51:06+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
    "id": "89568872-a865-4e19-8a7c-6f11965a3195",
    "name": "fiscalizacao-termo-de-apreensao",
    "title": "Fiscalização - termo de apreensão",
@@ -1893,19 +1935,6 @@
    "prov_records": 3,
    "prov_log": "89568872-a865-4e19-8a7c-6f11965a3195.jsonld",
    "changes": 3,
-   "last_change": "2026-12-02T02:09:21+00:00",
-   "last_type": "CONTENT_MOD"
-  },
-  {
-   "id": "5d850331-ceba-46d0-a83e-05f011d9a3e8",
-   "name": "efluentes-liquidos",
-   "title": "Efluentes Líquidos",
-   "organization": "Dados Abertos",
-   "resources": 4,
-   "metadata_modified": "2026-12-01T20:03:32.091111",
-   "prov_records": 1,
-   "prov_log": "5d850331-ceba-46d0-a83e-05f011d9a3e8.jsonld",
-   "changes": 1,
    "last_change": "2026-12-02T02:09:21+00:00",
    "last_type": "CONTENT_MOD"
   },
@@ -2909,11 +2938,24 @@
    "changes": 0,
    "last_change": null,
    "last_type": null
+  },
+  {
+   "id": "0aad26a3-e47d-44c9-a3cd-8ca084bfa977",
+   "name": "audit-probe-1314123",
+   "title": "AUDIT PROBE 1314123 - 可删除",
+   "organization": "Dados Abertos",
+   "resources": 1,
+   "metadata_modified": "2026-12-03T23:20:49.611845",
+   "prov_records": 0,
+   "prov_log": null,
+   "changes": 0,
+   "last_change": null,
+   "last_type": null
   }
  ],
  "hosts_now": {
   "stibamadadosabertosprd.blob.core.windows.net": 300,
-  "dadosabertos.ibama.gov.br": 158,
+  "dadosabertos.ibama.gov.br": 159,
   "siscom.ibama.gov.br": 29,
   "siscom.ibama.gov.br:80": 3,
   "pamgia.ibama.gov.br": 1

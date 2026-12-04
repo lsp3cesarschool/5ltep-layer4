@@ -6,10 +6,10 @@ PROV-DM records; do not edit by hand. Times are UTC (detection time, i.e., the
 first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-06-09
-- **Datasets in the latest snapshot:** 79
-- **Changes recorded as PROV events:** 55 (5 critical)
-- **New datasets:** 23
-- **Last change detected:** 2026-12-02 02:09 UTC
+- **Datasets in the latest snapshot:** 80
+- **Changes recorded as PROV events:** 56 (5 critical)
+- **New datasets:** 24
+- **Last change detected:** 2026-12-04 07:51 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -20,7 +20,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Month | PROV events | Critical | New datasets |
 |---|---:|---:|---:|
-| 2026-12 | 2 | 0 | 0 |
+| 2026-12 | 3 | 0 | 1 |
 | 2026-11 | 13 | 5 | 10 |
 | 2026-10 | 8 | 0 | 5 |
 | 2026-09 | 8 | 0 | 0 |
@@ -32,6 +32,8 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-04 07:51 | [Efluentes Líquidos](https://dadosabertos.ibama.gov.br/dataset/efluentes-liquidos) | `CONTENT_MOD` | Metadata timestamp updated | [log](provenance_logs/5d850331-ceba-46d0-a83e-05f011d9a3e8.jsonld) |
+| 2026-12-04 07:51 | [AUDIT PROBE 1314123 - 可删除](https://dadosabertos.ibama.gov.br/dataset/audit-probe-1314123) | `NEW` | Dataset published (1 resources) |  |
 | 2026-12-02 02:09 | [Fiscalização - termo de apreensão](https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-apreensao) | `CONTENT_MOD` | 3 resource URL(s) changed | [log](provenance_logs/89568872-a865-4e19-8a7c-6f11965a3195.jsonld) |
 | 2026-12-02 02:09 | [Efluentes Líquidos](https://dadosabertos.ibama.gov.br/dataset/efluentes-liquidos) | `CONTENT_MOD` | 4 resource URL(s) changed (4 moved from dadosabertos.ibama.gov.br to stibamadadosabertosprd.blob.core.windows.net); license title changed | [log](provenance_logs/5d850331-ceba-46d0-a83e-05f011d9a3e8.jsonld) |
 | 2026-11-25 21:37 | [Pessoas jurídicas inscritas no CTF/AIDA](https://dadosabertos.ibama.gov.br/dataset/pessoas-juridicas-inscritas-no-ctf-aida) | `SCHEMA_DRIFT` | 1 resource(s) added; description edited | [log](provenance_logs/520bbf04-e66f-430b-813b-2efd4bc0d56e.jsonld) |
