@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
  "label": "cross-check",
- "message": "stale: 2 divergence(s) · 2026-12-04",
- "color": "orange"
+ "message": "in sync · 2026-12-05",
+ "color": "brightgreen"
 }
