@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T20:44:14.436723+00:00",
+ "generated_at": "2026-12-05T07:37:10.800678+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-06-09T14:25:14+00:00",
-  "last_cycle": "2026-12-04T20:43:58+00:00",
-  "cycles": 604,
+  "last_cycle": "2026-12-05T07:36:49+00:00",
+  "cycles": 605,
   "cycles_by_day": {
    "2026-06-09": 2,
    "2026-06-10": 4,
@@ -191,9 +191,10 @@
    "2026-12-01": 1,
    "2026-12-02": 1,
    "2026-12-03": 1,
-   "2026-12-04": 2
+   "2026-12-04": 2,
+   "2026-12-05": 1
   },
-  "cycles_30d": 61,
+  "cycles_30d": 60,
   "max_gap_hours_30d": 28.9,
   "distinct_snapshots": 45,
   "failures": [
