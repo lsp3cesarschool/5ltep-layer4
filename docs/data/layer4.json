@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T07:58:12.460798+00:00",
+ "generated_at": "2026-12-08T01:55:21.187677+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-06-09T14:25:14+00:00",
-  "last_cycle": "2026-12-07T07:57:53+00:00",
-  "cycles": 609,
+  "last_cycle": "2026-12-08T01:55:03+00:00",
+  "cycles": 610,
   "cycles_by_day": {
    "2026-06-09": 2,
    "2026-06-10": 4,
@@ -194,11 +194,12 @@
    "2026-12-04": 2,
    "2026-12-05": 2,
    "2026-12-06": 2,
-   "2026-12-07": 1
+   "2026-12-07": 1,
+   "2026-12-08": 1
   },
-  "cycles_30d": 60,
+  "cycles_30d": 59,
   "max_gap_hours_30d": 28.9,
-  "distinct_snapshots": 45,
+  "distinct_snapshots": 46,
   "failures": [
    {
     "run_id": 45705983742,
@@ -346,21 +347,35 @@
   "unread_last_cycle": []
  },
  "totals": {
-  "datasets": 80,
-  "resources": 492,
+  "datasets": 81,
+  "resources": 497,
   "organizations": 1,
   "prov_events": 56,
   "prov_records": 56,
   "critical": 5,
   "datasets_changed": 35,
   "by_type": {
+   "NEW": 25,
    "CONTENT_MOD": 51,
-   "NEW": 24,
    "SCHEMA_DRIFT": 5,
    "REMOVED": 15
   }
  },
  "events": [
+  {
+   "when": "2026-12-08T01:55:03+00:00",
+   "type": "NEW",
+   "severity": "INFO",
+   "dataset_id": "4cd8f84d-2bbe-4184-b583-bef08343bb0e",
+   "name": "pwnp79151",
+   "title": "p",
+   "summary": "Dataset published (5 resources)",
+   "summary_pt": "Conjunto publicado (5 recursos)",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
   {
    "when": "2026-12-04T07:51:06+00:00",
    "type": "CONTENT_MOD",
@@ -2449,6 +2464,19 @@
    "last_type": "CONTENT_MOD"
   },
   {
+   "id": "4cd8f84d-2bbe-4184-b583-bef08343bb0e",
+   "name": "pwnp79151",
+   "title": "p",
+   "organization": "Dados Abertos",
+   "resources": 5,
+   "metadata_modified": "2026-12-07T16:50:01.074803",
+   "prov_records": 0,
+   "prov_log": null,
+   "changes": 0,
+   "last_change": null,
+   "last_type": null
+  },
+  {
    "id": "6dc5f349-b474-484a-b8be-9012f952fd99",
    "name": "vias-despavimentadas",
    "title": "Vias Despavimentadas",
@@ -2958,9 +2986,10 @@
  ],
  "hosts_now": {
   "stibamadadosabertosprd.blob.core.windows.net": 300,
-  "dadosabertos.ibama.gov.br": 159,
+  "dadosabertos.ibama.gov.br": 163,
   "siscom.ibama.gov.br": 29,
   "siscom.ibama.gov.br:80": 3,
+  "x": 1,
   "pamgia.ibama.gov.br": 1
  },
  "urls_without_host": [],
