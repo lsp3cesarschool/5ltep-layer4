@@ -134,5 +134,13 @@
   "detail": "step: Alert on CRITICAL schema change (SCHEMA_DRIFT / RETRO_ALTER)",
   "step": "Alert on CRITICAL schema change (SCHEMA_DRIFT / RETRO_ALTER)",
   "source": "actions"
+ },
+ {
+  "run_id": 48127192905,
+  "when": "2026-12-08T18:11:32+00:00",
+  "category": "portal_down",
+  "detail": "HTTP 502 Bad Gateway (/api/3/action/package_list)",
+  "step": "Run monitoring cycle",
+  "source": "cycle"
  }
 ]
