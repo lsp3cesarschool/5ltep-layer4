@@ -1,21 +1,26 @@
 {
-  "status": "IN_SYNC",
-  "checked_at": "2026-12-08T14:46:56.204974+00:00",
-  "duration_seconds": 30.55,
+  "status": "ERROR",
+  "checked_at": "2026-12-09T17:10:52.279349+00:00",
+  "duration_seconds": 5.48,
   "portal_url": "https://dadosabertos.ibama.gov.br",
   "snapshot_run_id": "20261208T015503Z",
   "snapshot_file": "snapshot_20261208T015503Z.json",
-  "snapshot_age_hours": 12.86,
+  "snapshot_age_hours": 39.26,
   "monitor_tolerance_hours": 7,
-  "coverage_ratio": 1.0,
+  "coverage_ratio": 0.0,
   "min_coverage_ratio": 0.9,
   "datasets": {
     "snapshot": 81,
-    "live": 81,
-    "shared": 81,
+    "live": 0,
+    "shared": 0,
     "added": [],
     "removed": []
   },
   "modified": [],
-  "errors": []
+  "errors": [
+    {
+      "name": "package_list",
+      "error": "502 Server Error: Bad Gateway for url: https://dadosabertos.ibama.gov.br/api/3/action/package_list"
+    }
+  ]
 }

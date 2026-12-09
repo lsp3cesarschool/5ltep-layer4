@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
  "label": "cross-check",
- "message": "in sync · 2026-12-08",
- "color": "brightgreen"
+ "message": "error: 0% reached · 2026-12-09",
+ "color": "red"
 }
