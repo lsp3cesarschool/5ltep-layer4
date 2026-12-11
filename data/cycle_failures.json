@@ -166,5 +166,13 @@
   "detail": "HTTP 502 Bad Gateway (/api/3/action/package_list)",
   "step": "Run monitoring cycle",
   "source": "cycle"
+ },
+ {
+  "run_id": 48807967372,
+  "when": "2026-12-11T14:57:21+00:00",
+  "category": "portal_down",
+  "detail": "HTTP 502 Bad Gateway (/api/3/action/package_list)",
+  "step": "Run monitoring cycle",
+  "source": "cycle"
  }
 ]
