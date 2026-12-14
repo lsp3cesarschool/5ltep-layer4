@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T21:23:47.555879+00:00",
+ "generated_at": "2026-12-14T13:56:34.942839+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4",
  "portal": {
@@ -201,6 +201,14 @@
   "max_gap_hours_30d": 28.9,
   "distinct_snapshots": 46,
   "failures": [
+   {
+    "run_id": 49302685265,
+    "when": "2026-12-14T13:56:25+00:00",
+    "category": "portal_down",
+    "detail": "HTTP 502 Bad Gateway (/api/3/action/package_list)",
+    "step": "Run monitoring cycle",
+    "source": "cycle"
+   },
    {
     "run_id": 49165693825,
     "when": "2026-12-13T21:23:38+00:00",
@@ -403,8 +411,8 @@
    }
   ],
   "failures_by_category": {
+   "portal_down": 11,
    "blocked": 11,
-   "portal_down": 10,
    "dns": 3,
    "unknown": 1
   },
