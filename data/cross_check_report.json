@@ -1,11 +1,11 @@
 {
   "status": "ERROR",
-  "checked_at": "2026-12-14T19:52:40.733805+00:00",
-  "duration_seconds": 5.29,
+  "checked_at": "2026-12-15T23:38:27.919030+00:00",
+  "duration_seconds": 4.89,
   "portal_url": "https://dadosabertos.ibama.gov.br",
   "snapshot_run_id": "20261208T015503Z",
   "snapshot_file": "snapshot_20261208T015503Z.json",
-  "snapshot_age_hours": 161.96,
+  "snapshot_age_hours": 189.72,
   "monitor_tolerance_hours": 7,
   "coverage_ratio": 0.0,
   "min_coverage_ratio": 0.9,
@@ -20,7 +20,7 @@
   "errors": [
     {
       "name": "package_list",
-      "error": "502 Server Error: Bad Gateway for url: https://dadosabertos.ibama.gov.br/api/3/action/package_list"
+      "error": "HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_list (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.gov.br' ([Errno -5] No address associated with hostname)\"))"
     }
   ]
 }
