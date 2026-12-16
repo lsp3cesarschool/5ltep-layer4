@@ -222,5 +222,13 @@
   "detail": "NameResolutionError (dadosabertos.ibama.gov.br)",
   "step": "Run monitoring cycle",
   "source": "cycle"
+ },
+ {
+  "run_id": 49903533536,
+  "when": "2026-12-16T21:00:07+00:00",
+  "category": "dns",
+  "detail": "NameResolutionError (dadosabertos.ibama.gov.br)",
+  "step": "Run monitoring cycle",
+  "source": "cycle"
  }
 ]
