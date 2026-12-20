@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T17:15:12.979266+00:00",
+ "generated_at": "2026-12-20T21:30:05.188248+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4",
  "portal": {
@@ -201,6 +201,14 @@
   "max_gap_hours_30d": 28.9,
   "distinct_snapshots": 46,
   "failures": [
+   {
+    "run_id": 50682433902,
+    "when": "2026-12-20T21:29:56+00:00",
+    "category": "dns",
+    "detail": "NameResolutionError (dadosabertos.ibama.gov.br)",
+    "step": "Run monitoring cycle",
+    "source": "cycle"
+   },
    {
     "run_id": 50655329565,
     "when": "2026-12-20T17:15:04+00:00",
@@ -539,7 +547,7 @@
    }
   ],
   "failures_by_category": {
-   "dns": 18,
+   "dns": 19,
    "portal_down": 12,
    "blocked": 11,
    "unknown": 1
