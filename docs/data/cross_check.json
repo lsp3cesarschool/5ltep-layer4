@@ -1,11 +1,11 @@
 {
  "status": "ERROR",
- "checked_at": "2026-12-20T09:39:29.792592+00:00",
- "duration_seconds": 5.09,
+ "checked_at": "2026-12-21T11:01:16.358430+00:00",
+ "duration_seconds": 4.93,
  "portal_url": "https://dadosabertos.ibama.gov.br",
  "snapshot_run_id": "20261208T015503Z",
  "snapshot_file": "snapshot_20261208T015503Z.json",
- "snapshot_age_hours": 295.74,
+ "snapshot_age_hours": 321.1,
  "monitor_tolerance_hours": 7,
  "coverage_ratio": 0.0,
  "min_coverage_ratio": 0.9,
@@ -23,6 +23,6 @@
    "error": "HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_list (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.gov.br' ([Errno -5] No address associated with hostname)\"))"
   }
  ],
- "sentence": "❌ **Cross-check error** — last attempt 2026-12-20 09:39 UTC; coverage 0% below 90% threshold (1 fetch failure(s)). See `data/cross_check_report.json`.",
- "sentence_pt": "❌ **Erro na verificação cruzada** — última tentativa em 2026-12-20 09:39 UTC; cobertura de 0%, abaixo do limite de 90% (1 falha(s) de consulta). Veja `data/cross_check_report.json`."
+ "sentence": "❌ **Cross-check error** — last attempt 2026-12-21 11:01 UTC; coverage 0% below 90% threshold (1 fetch failure(s)). See `data/cross_check_report.json`.",
+ "sentence_pt": "❌ **Erro na verificação cruzada** — última tentativa em 2026-12-21 11:01 UTC; cobertura de 0%, abaixo do limite de 90% (1 falha(s) de consulta). Veja `data/cross_check_report.json`."
 }
