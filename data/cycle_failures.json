@@ -542,5 +542,13 @@
   "detail": "HTTP 403 Forbidden (/api/3/action/package_list)",
   "step": "Run monitoring cycle",
   "source": "cycle"
+ },
+ {
+  "run_id": 52768987306,
+  "when": "2026-12-30T14:22:14+00:00",
+  "category": "blocked",
+  "detail": "HTTP 403 Forbidden (/api/3/action/package_list)",
+  "step": "Run monitoring cycle",
+  "source": "cycle"
  }
 ]
