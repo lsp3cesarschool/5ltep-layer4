@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2027-01-02T05:58:49.240491+00:00",
+ "generated_at": "2027-01-02T13:33:17.960476+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4",
  "portal": {
@@ -201,6 +201,14 @@
   "max_gap_hours_30d": 28.9,
   "distinct_snapshots": 46,
   "failures": [
+   {
+    "run_id": 53304404620,
+    "when": "2027-01-02T13:33:08+00:00",
+    "category": "blocked",
+    "detail": "HTTP 403 Forbidden (/api/3/action/package_list)",
+    "step": "Run monitoring cycle",
+    "source": "cycle"
+   },
    {
     "run_id": 53257169349,
     "when": "2027-01-02T05:58:40+00:00",
@@ -811,7 +819,7 @@
    }
   ],
   "failures_by_category": {
-   "blocked": 42,
+   "blocked": 43,
    "dns": 21,
    "portal_down": 12,
    "unknown": 1
